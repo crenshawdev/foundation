@@ -1,4 +1,4 @@
-# Foundation
+![Foundation](assets/foundation/foundation-banner.png)
 
 Foundation is a Claude Code plugin marketplace. It lists Cadence, burnrate, Headroom and Seldon, so you add one marketplace and install any of them from it.
 
